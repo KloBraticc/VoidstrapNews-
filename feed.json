@@ -2,6 +2,17 @@
   "version": 1,
   "posts": [
     {
+      "id": "2026-12-23-voidstrap-v2-is-out",
+      "date": "2026-12-23",
+      "title": "Voidstrap v2 is out",
+      "body": "The biggest Voidstrap update so far, with Voidstrap Mods, a full account manager, a 3D avatar editor and a redesigned Home and Library.",
+      "image": "https://raw.githubusercontent.com/KloBraticc/Voidstrap/main/assets/save.png",
+      "links": [
+        { "label": "Release v2.0.0.0", "url": "https://github.com/KloBraticc/Voidstrap/releases/tag/v2.0.0.0" },
+        { "label": "Repository", "url": "https://github.com/KloBraticc/Voidstrap" }
+      ]
+    },
+    {
       "id": "2026-10-07-voidstrap-now-supports-linux",
       "date": "2026-10-07",
       "title": "Voidstrap now supports Linux",
